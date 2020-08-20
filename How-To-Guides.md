@@ -6,6 +6,8 @@ If you don't use a package manager, the quickest way to get started is to downlo
 
 The downside to this is that this needs to be done for every Hugo project you have on your computer. If you are working with multiple Hugo projects, it would be better to install Hugo globally.
 
+## How to work with the command line
+
 ## How to create a post
 
 This guide assumes you have a hugo.exe in the root of your project. If you installed Hugo globally, simply omit the `.exe` in each hugo command, e.g. `hugo serve` instead of `hugo.exe serve`.
