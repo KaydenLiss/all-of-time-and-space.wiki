@@ -1,10 +1,8 @@
 ## How to install Hugo
 
-### With a package manager
-
 You can install Hugo using your package manager (e.g. Pacman, Brew, Chocolatey).
 
-### Without a package manager
+### How to install Hugo without a package manager
 
 If you don't use a package manager, the quickest way to get started is to download the latest release on https://github.com/gohugoio/hugo/releases and put the hugo.exe in the root folder of the project.
 
