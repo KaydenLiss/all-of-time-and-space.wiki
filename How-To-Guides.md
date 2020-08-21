@@ -34,3 +34,16 @@ This guide assumes you have a hugo.exe in the root of your project. If you insta
 ## How to edit a post
 
 ## How to change the configurations
+
+## How to send an E-Mail with Mailchimp
+
+1. Log in to [Mailchimp](https://mailchimp.com/) and click on "Create Campaign" in the top right corner.
+2. Select the campaign type "E-Mail"
+3. Give your campaign a name (e.g. the name of the post you just published) and click on "Begin".
+4. Use the defaults for "To" and "From"
+5. Add a subject and, optionally, a preview text
+6. Then, under content, click on "Design E-Mail"
+7. Choose a mail template, ideally a relatively simple one (e.g. "Simple Text" under "Basic") - or, if you already have a custom mail template, you can select it under "Saved Templates".
+8. Edit the text (and images) and then click on "Continue" in the top right corner.
+9. Send yourself a test e-mail
+10. Click "send"
