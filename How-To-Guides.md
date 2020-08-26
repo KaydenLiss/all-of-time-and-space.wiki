@@ -18,6 +18,14 @@ Open your command line tool, e.g. cmd ("Eingabeaufforderung") on Windows, iTerm 
 
 ## How to work with Git
 
+Git is a version control system, in our case the repository is hosted on Github (which also takes care of Deployment for us).
+
+
+
+One important aspect of Git is branching. I am omitting this for now, as a single user should be able to push to master without conflicts. However, if multiple people are using the repository, I would definitely recommend looking into this.
+
+For a more in-depth introduction, check out [this interactive tutorial](https://learngitbranching.js.org/) or [this handbook](https://guides.github.com/introduction/git-handbook/).
+
 ## How to create a post
 
 This guide assumes you have a hugo.exe in the root of your project. If you installed Hugo globally, simply omit the `.exe` in each hugo command, e.g. `hugo serve` instead of `hugo.exe serve`.
@@ -37,7 +45,7 @@ This guide assumes you have a hugo.exe in the root of your project. If you insta
 10. Build the project by running ```hugo.exe``` on the command line
 11. Check your changes using ```git status``` or ``git diff```
 12. Add your changes using ```git add *```
-13. Commit your changes using ```git commit -a -m "YOUR COMMIT MESSAGE"``` (Commit message can be something like "added new article" or "changed about page")
+13. Commit your changes using ```git commit -m "YOUR COMMIT MESSAGE"``` (Commit message can be something like "added new article" or "changed about page")
 14. Run ```git status``` again to make sure you have no uncommitted changes
 15. Push your changes using ```git push```
 
