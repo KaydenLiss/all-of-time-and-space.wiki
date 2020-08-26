@@ -8,11 +8,21 @@ The downside to this is that this needs to be done for every Hugo project you ha
 
 ## How to work with the command line
 
+Open your command line tool, e.g. cmd ("Eingabeaufforderung") on Windows, iTerm on Mac, Konsole on Linux.
+
+* To see the files and directories in your current location, use `ls` (Unix) or `dir` (Windows).
+* To change directories, use `cd` (e.g. `cd Documents`). This is the equivalent of going inside the Documents folder in your file-manager.
+* To change multiple directories, you can either use `cd` several times (e.g. `cd Documents` -> `cd Git` -> `cd all-of-time-and-space`), or you can do it in one command (e.g. `cd Documents/Git/all-of-time-and-space`).
+* To change directories more quickly (and to avoid typos), you can enter just the beginning of the directory name and then press tab. Your tool should then automatically complete the name for you. Depending on your command line tool, you may need to enter several letters to avoid ambiguity (e.g. `cd Doc` and then press tab, because `cd Do` could be either Documents or Downloads).
+* To change to the directory above the one you are in, use `cd ..`.
+
+## How to work with Git
+
 ## How to create a post
 
 This guide assumes you have a hugo.exe in the root of your project. If you installed Hugo globally, simply omit the `.exe` in each hugo command, e.g. `hugo serve` instead of `hugo.exe serve`.
 
-1. Navigate to the project via command line (Eingabeaufforderung) using cd (cd documents -> cd git -> cd all-of-time-and-space)
+1. Navigate to the project via command line.
 2. Make sure your repository is up to date by running ```git pull```
 3. If project is not running, run ```hugo.exe serve```
 4. Create the post with ```hugo.exe new posts/NAME-OF-POST/index.md```
