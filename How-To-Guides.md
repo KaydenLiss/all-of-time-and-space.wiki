@@ -26,7 +26,9 @@ One important aspect of Git is branching. I am omitting this for now, as a singl
 
 For a more in-depth introduction, check out [this interactive tutorial](https://learngitbranching.js.org/) or [this handbook](https://guides.github.com/introduction/git-handbook/).
 
-## How to create a post
+## How to work with Hugo
+
+### How to create a post
 
 This guide assumes you have a hugo.exe in the root of your project. If you installed Hugo globally, simply omit the `.exe` in each hugo command, e.g. `hugo serve` instead of `hugo.exe serve`.
 
@@ -49,9 +51,9 @@ This guide assumes you have a hugo.exe in the root of your project. If you insta
 14. Run ```git status``` again to make sure you have no uncommitted changes
 15. Push your changes using ```git push```
 
-## How to edit a post
+### How to edit a post
 
-## How to change the configurations
+### How to change the configurations
 
 ## How to send an E-Mail with Mailchimp
 
