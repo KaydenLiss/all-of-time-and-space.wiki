@@ -20,7 +20,7 @@ Open your command line tool, e.g. cmd ("Eingabeaufforderung") on Windows, iTerm 
 
 Git is a version control system, in our case the repository is hosted on Github (which also takes care of Deployment for us).
 
-
+TO-DO: Add common commands
 
 One important aspect of Git is branching. I am omitting this for now, as a single user should be able to push to master without conflicts. However, if multiple people are using the repository, I would definitely recommend looking into this.
 
