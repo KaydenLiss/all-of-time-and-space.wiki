@@ -33,6 +33,7 @@ Github also takes care of updating the website for us: The content of the `docs`
 
 Here are some common commands for the Git command line interface:
 
+* `git clone <url>` -> create a local copy of a remote repository
 * `git status` -> see which files have changed (red = unstaged, green = staged for commit)
 * `git add <file/folder>` -> stage a certain file or folder for commit. To stage all files, use `git add *`.
 * `git reset` -> unstage all files (this is a soft reset; to revert all changes, use `git reset --hard`)
