@@ -1,5 +1,0 @@
-## Hugo
-
-## Git
-
-## Mailchimp
