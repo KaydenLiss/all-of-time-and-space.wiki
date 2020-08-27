@@ -48,32 +48,53 @@ For a more in-depth introduction, check out [this interactive tutorial](https://
 
 ## How to work with Hugo
 
-### How to create a post
-
 This guide assumes you have a hugo.exe in the root of your project. If you installed Hugo globally, simply omit the `.exe` in each hugo command, e.g. `hugo serve` instead of `hugo.exe serve`.
+
+### How to create a post
 
 1. Navigate to the project via command line.
 2. Make sure your repository is up to date by running ```git pull```
-3. If project is not running, run ```hugo.exe serve```
+3. If the project is not running, run ```hugo.exe serve``` (in a separate terminal window)
 4. Create the post with ```hugo.exe new posts/NAME-OF-POST/index.md```
-5. Adjust meta-data as needed, add
+5. Open the project in your IDE and find the post you want to edit in `content/posts/<name-of-post>`
+6. Adjust meta-data as needed, add
     * author
     * description (for preview on front page)
     * categories (= country)
-6. Add an image named preview.jpg (other endings also possible)
-7. Write your text
-8. Set draft to false
-9. Check your changes under http://localhost:1313/
-10. Build the project by running ```hugo.exe``` on the command line
-11. Check your changes using ```git status``` or ``git diff```
-12. Add your changes using ```git add *```
-13. Commit your changes using ```git commit -m "YOUR COMMIT MESSAGE"``` (Commit message can be something like "added new article" or "changed about page")
-14. Run ```git status``` again to make sure you have no uncommitted changes
+7. Add an image named preview.jpg (other endings also possible)
+8. Write your text
+9. Set draft to false
+10. Check your changes under http://localhost:1313/
+11. Build the project by running ```hugo.exe``` on the command line
+12. Check your changes using ```git status```
+13. Add your changes using ```git add *```
+14. Commit your changes using ```git commit -m "YOUR COMMIT MESSAGE"``` (Commit message can be something like "added new article" or "changed about page")
 15. Push your changes using ```git push```
 
 ### How to edit a post
 
+1. Navigate to the project via command line.
+2. Make sure your repository is up to date by running ```git pull```
+3. If the project is not running, run ```hugo.exe serve``` (in a separate terminal window)
+4. Open the project in your IDE and find the post you want to edit in `content/posts/<name-of-post>`
+5. Check your changes under http://localhost:1313/
+6. Build the project by running ```hugo.exe``` on the command line
+7. Check your changes using ```git status```
+8. Add your changes using ```git add *```
+9. Commit your changes using ```git commit -m "YOUR COMMIT MESSAGE"``` (Commit message can be something like "added new article" or "changed about page")
+10. Push your changes using ```git push```
+
 ### How to change the configurations
+
+A lot of parts of the blog can be configured. For example, countries can be enabled for the interactive map and category groups for the Categories page can be added.
+
+The way you change these is similar to how you would edit a post, except that instead of adjusting files for a post, you need to change the `config.toml`, which you can find in the root folder of the project.
+
+To find out how specific properties of the theme can be configured, check out the [Theme Configuration page](https://github.com/kayliz/all-of-time-and-space/wiki/Theme-Configuration).
+
+If the syntax of TOML files is new to you, you may also want to have a look at the [Wiki article](https://en.wikipedia.org/wiki/TOML).
+
+Non theme-specific Hugo configurations can be found [here](https://gohugo.io/getting-started/configuration/#all-configuration-settings), but you shouldn't need to change these much after the initial setup.
 
 ## How to send an E-Mail with Mailchimp
 
