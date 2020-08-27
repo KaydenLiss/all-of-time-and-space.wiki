@@ -18,7 +18,7 @@ Open your command line tool, e.g. cmd ("Eingabeaufforderung") on Windows, iTerm 
 
 ## How to work with Git
 
-Git is a version control system. We use it to maintain our code base because the history makes it possible to access previous versions of the project. It also makes it relatively easy for several people to work on the same project, because it can help resolve conflicts if several people change the same file.
+Git is a version control system. We use it to maintain our code base because the history makes it possible to access previous versions of the project. It also makes it relatively easy for several people to work on the same project, because it can help resolve conflicts if several people change the same file - and you can do a lot of work offline!
 
 In the case of `All of Time and Space`, the Git project (also called repository) is hosted on Github, but each team member also has a copy (or clone) of the repository on their computer.
 
@@ -49,6 +49,10 @@ For a more in-depth introduction, check out [this interactive tutorial](https://
 ## How to work with Hugo
 
 This guide assumes you have a hugo.exe in the root of your project. If you installed Hugo globally, simply omit the `.exe` in each hugo command, e.g. `hugo serve` instead of `hugo.exe serve`.
+
+The posts themeselves are written using markdown (check out [this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) if you need help).
+
+The [meta data](https://gohugo.io/content-management/front-matter/) is usually [YAML](https://en.wikipedia.org/wiki/YAML) by default, but you can use [TOML](https://en.wikipedia.org/wiki/TOML) or [JSON](https://en.wikipedia.org/wiki/JSON) if you prefer.
 
 ### How to create a post
 
