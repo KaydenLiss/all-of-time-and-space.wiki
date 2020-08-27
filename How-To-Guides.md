@@ -18,11 +18,31 @@ Open your command line tool, e.g. cmd ("Eingabeaufforderung") on Windows, iTerm 
 
 ## How to work with Git
 
-Git is a version control system, in our case the repository is hosted on Github (which also takes care of Deployment for us).
+Git is a version control system. We use it to maintain our code base because the history makes it possible to access previous versions of the project. It also makes it relatively easy for several people to work on the same project, because it can help resolve conflicts if several people change the same file.
 
-TO-DO: Add common commands
+In the case of `All of Time and Space`, the Git project (also called repository) is hosted on Github, but each team member also has a copy (or clone) of the repository on their computer.
 
-One important aspect of Git is branching. I am omitting this for now, as a single user should be able to push to master without conflicts. However, if multiple people are using the repository, I would definitely recommend looking into this.
+When we make changes to the project, we usually change the files on our computer. Then we save (commit) our changes in our local repository and upload (push) these changes to the remote repository (Github).
+
+Each commit contains information:
+* Which files were changed?
+* Who changed them and when?
+* Why were they changed?
+
+Github also takes care of updating the website for us: The content of the `docs` folder on the `master` branch is deployed via Github Pages.
+
+Here are some common commands for the Git command line interface:
+
+* `git status` -> see which files have changed (red = unstaged, green = staged for commit)
+* `git add <file/folder>` -> stage a certain file or folder for commit. To stage all files, use `git add *`.
+* `git reset` -> unstage all files (this is a soft reset; to revert all changes, use `git reset --hard`)
+* `git commit -m <commit message>` -> save all your changes into a single commit (and write a meaningful commit message!)
+* `git pull` -> update your local repository by pulling commits from Github
+* `git push` -> update the remote repository by pushing commits to Github
+
+There are also graphical user interfaces for Git (e.g. GitKraken, Sourcetree). You may find it easier to work with one of these than with the command line interface.
+
+One important aspect of Git is branching. I am omitting this for now, as a single user should be able to push to `master` without conflicts. However, if multiple people are using the repository, I would definitely recommend looking into this.
 
 For a more in-depth introduction, check out [this interactive tutorial](https://learngitbranching.js.org/) or [this handbook](https://guides.github.com/introduction/git-handbook/).
 
