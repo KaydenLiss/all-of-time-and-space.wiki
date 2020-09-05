@@ -43,7 +43,22 @@ Here are some common commands for the Git command line interface:
 
 There are also graphical user interfaces for Git (e.g. GitKraken, Sourcetree). You may find it easier to work with one of these than with the command line interface.
 
-One important aspect of Git is branching. I am omitting this for now, as a single user should be able to push to `master` without conflicts. However, if multiple people are using the repository, I would definitely recommend looking into this.
+### Branching
+
+One important aspect of Git is branching. If you are the only person working on a project, you can skip this, as you should be able to push straight to `master` without conflicts. However, if multiple people are using the repository, I would definitely recommend looking into this.
+
+#### What are branches?
+
+// To-Do
+
+#### How to switch between branches
+
+* Change to an existing branch: `git checkout <branch-name>`
+* Change to a new branch: `git checkout -b <branch-name>`
+* List all branches: `git branch` (Your current branch will be displayed with a star beside it)
+* Delete a branch locally: `git branch -D <branch-name>`
+
+Once you have created a new branch and committed your changes, you will probably want to push them to git. To do this, first enter `git push`. This will produce an error, as your local branch does not yet have an upstream, but git will also provide you with the command to create an upstream for your branch: `git push --set-upstream origin <branch-name>`. Copy this command and execute it.
 
 For a more in-depth introduction, check out [this interactive tutorial](https://learngitbranching.js.org/) or [this handbook](https://guides.github.com/introduction/git-handbook/).
 
